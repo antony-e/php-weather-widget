@@ -59,7 +59,7 @@ $weatherLookup = array(
 	$data = file_get_contents($apiurl);
 	$weatherObj = json_decode($data);
     $output = ''.$myTZ;
-    $output .= '<div class="weather_forecast">';
+    $output .= '<div class="weather_forecast" style="background-image: url(/weather_widget/images/background_'.$weatherObj->daily->weather_code[0].'.jpg);">';
     $output .= '<div class="weather_today">';
     $output .= '<div class="weather_today_left">';
     $output .= '<div class="weather_city">'.$city.'</div>';
